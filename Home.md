@@ -1,4 +1,3 @@
-![samurai](https://github.com/stantibuscelsior27/SINS-Lab/SAFARI/wiki/Home/master/images/samurai.png)
 
 Welcome to the SAFARI wiki!
 
@@ -28,6 +27,8 @@ Right now we will assume that all programs have been installed, you have the req
 When you download SAFARI from **https://github.com/SINS-Lab/SAFARI/** you will find out that **safari.exe** is located in the directory: _SAFARI/Safari/bin/debug_ . You will need to copy this file and place it in the folder you wish to run your guis in. (GUI/gui stands for graphical user interface.) I compiled my data in the gui subfolder so from here on out I will explain things from running code in that subfolder. 
 
 Test:
+
+
 
 
 Installing Codeblocks: do this later as a separate page.
