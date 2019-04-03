@@ -26,9 +26,29 @@ Right now we will assume that all programs have been installed, you have the req
 
 When you download SAFARI from **https://github.com/SINS-Lab/SAFARI/** you will find out that **safari.exe** is located in the directory: _SAFARI/Safari/bin/debug_ . You will need to copy this file and place it in the folder you wish to run your guis in. (GUI/gui stands for graphical user interface.) I compiled my data in the gui subfolder so from here on out I will explain things from running code in that subfolder. 
 
-Test:
+Open up Anaconda Navigator, and install Spyder. Then click launch Spyder. Next click open and go to where you placed your safari_gui.py. click open. Then click the green arrow (/run). This will pop up a gui that looks like the following:
 
-![koala](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/Koala.png)
+
+This is where you set the initial parameters for the surface, the in coming ion beam, and the detector. For a very basic run that already has a crystal lattice specified with directions you can edit the initial Energy, azimuth angle, and phi angle.  You can also edit the incoming ion (projectile mass) and symbol, but I kept it the same with 22.989 amu which is a Sodium (Na) ion beam. One base example of initial values to use is:
+
+E_{0} = 100.0 (eV); \theta_{0} = 55.0 (degrees); \phi_{i} = 45.0 (degrees)
+E_{min} = 0.5 (eV); E_{max} = 100.0 (eV); E_{res} = 1.0 (eV)
+ang_{res} = 5.0 (degrees); grid scat chosen
+
+This is displayed in the safari_gui.py like the following:
+
+![safgui](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/safari_gui_image.png)
+
+Then click run. This will create the input file based on these and the other parameters in the gui. This input file is made of a time date stamp of the following format:
+            **20190402_185344.input**
+            (yearmonthday_hourminutesecond.input)
+            (This might make 20190402_185344.data, 20190402_185344.undata, and 20190402_185344.param files as well. )
+  
+
+This name is also updated in the safari.input file. but this is a garbage name so change it to something else. Like for what you chose for the crystal direction parameter: [7 8 8 ]. Thus I change this to 788.input. This also needs to be changed in the safari.input file. If you have the data, undata, and param files doe the same thing here. This naming convention using the crystal face will help us keep track of energy, theta, and phi ranges we do later in the compiling.
+
+
+
 
 
 Installing Codeblocks: do this later as a separate page.
