@@ -1,6 +1,6 @@
-Welcome to the SAFARI wiki!
+![samurai](https://github.com/SINS-Lab/SAFARI/wiki/Home/master/images/samurai.png)
 
-![samurai](https://github.com/SINS-Lab/SAFARI.wiki.git/images/samurai.jpg)
+Welcome to the SAFARI wiki!
 
 _"I am David your host, and I will be giving you the basics when it comes to running SAFARI. I am supported by my compadre in research,  Dwarven Fortress enthusiast, and chief editor Patrick Johnson, and my ever growing and knowledgeable adviser Dr. Chad Sosolik. Without further ado lets get right down to the nitty gritty"_:
 
