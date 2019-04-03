@@ -48,6 +48,8 @@ This name is also updated in the safari.input file. but this is a garbage name s
 
 Next close safari_gui.py. (you might get: An exception has occurred, use %tb to see the full traceback. Don't worry about that and continue with the other code.)
 
+run_generator.py uses information from template.input. So you will need to take the file that you created from safari_gui.py and rename it to template.input.
+
 Now open run_generator.py, and click the green arrow (run). You will be asked for the following so be ready with some of your earlier information when you compiled safari_gui.py (info required to give in parentheses below. You could deviate to different energy, and angle ranges if you wanted to):
 * Output base name? 
 * Energy start? (E_{min} )
