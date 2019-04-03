@@ -12,8 +12,16 @@ https://raw.githubusercontent.com/wiki/projectgroupname/projectfoldername/folder
 
 If we want to do this with a koala image picture that we are using in the shared SINS-lab directory we would do the following
 
-https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/koala.png
+https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/Koala.png
 
 This produces the following image:
 
- ![samurai](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/koala.png)
+ ![samurai](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/Koala.png)
+
+Also helpful links:
+
+https://help.github.com/en/articles/cloning-a-repository
+
+https://help.github.com/en/articles/adding-a-file-to-a-repository-using-the-command-line#platform-windows
+
+http://manpages.ubuntu.com/manpages/precise/man1/arm-linux-gnueabi-gfortran-4.4.1.html
