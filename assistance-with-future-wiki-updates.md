@@ -12,8 +12,8 @@ https://raw.githubusercontent.com/wiki/projectgroupname/projectfoldername/folder
 
 If we want to do this with a koala image picture that we are using in the shared SINS-lab directory we would do the following
 
-https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/koala.png
+https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/Koala.png
 
 This produces the following image:
 
- ![samurai](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/koala.png)
+ ![samurai](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/Koala.png)
