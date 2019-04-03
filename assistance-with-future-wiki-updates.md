@@ -17,3 +17,11 @@ https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/Koala.png
 This produces the following image:
 
  ![samurai](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/Koala.png)
+
+Also helpful links:
+
+https://help.github.com/en/articles/cloning-a-repository
+
+https://help.github.com/en/articles/adding-a-file-to-a-repository-using-the-command-line#platform-windows
+
+http://manpages.ubuntu.com/manpages/precise/man1/arm-linux-gnueabi-gfortran-4.4.1.html
