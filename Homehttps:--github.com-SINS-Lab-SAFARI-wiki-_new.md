@@ -28,7 +28,7 @@ When you download SAFARI from **https://github.com/SINS-Lab/SAFARI/** you will f
 
 Test:
 
-
+![koala](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/Koala.png)
 
 
 Installing Codeblocks: do this later as a separate page.
