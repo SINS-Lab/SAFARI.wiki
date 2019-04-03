@@ -1,4 +1,5 @@
-![samurai](https://github.com/SINS-Lab/SAFARI/wiki/Home/master/images/samurai.png)
+https://github.com/SINS-Lab/SAFARI/wiki/Home/blob/master/images/samurai.png|alt=samurai
+
 
 Welcome to the SAFARI wiki!
 
