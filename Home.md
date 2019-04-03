@@ -40,14 +40,26 @@ This is displayed in the safari_gui.py like the following:
 ![safgui](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/safari_gui_image.png)
 
 Then click run. This will create the input file based on these and the other parameters in the gui. This input file is made of a time date stamp of the following format:
-            **20190402_185344.input**
-            (yearmonthday_hourminutesecond.input)
-            (This might make 20190402_185344.data, 20190402_185344.undata, and 20190402_185344.param files as well. )
+* **20190402_185344.input**
+* (yearmonthday_hourminutesecond.input)
+* (This might make 20190402_185344.data, 20190402_185344.undata, and 20190402_185344.param files as well. )
   
+This name is also updated in the safari.input file. but this is a garbage name so change it to something else. Like for what you chose for the crystal direction parameter: [7 8 8 ]. Thus I change this to 788.input. This also needs to be changed in the safari.input file. If you have the data, undata, and param files doe the same thing here. This naming convention using the crystal face will help us keep track of energy, theta, and phi ranges we do later in the compiling. If you want to look at changing the basis of the crystal you will look at running crystalgen, crystalplot, crystalview, and basisgen.py. Right now basisgen.py only supports FCC which is all we have right now.
 
-This name is also updated in the safari.input file. but this is a garbage name so change it to something else. Like for what you chose for the crystal direction parameter: [7 8 8 ]. Thus I change this to 788.input. This also needs to be changed in the safari.input file. If you have the data, undata, and param files doe the same thing here. This naming convention using the crystal face will help us keep track of energy, theta, and phi ranges we do later in the compiling.
+Next close safari_gui.py. (you might get: An exception has occurred, use %tb to see the full traceback. Don't worry about that and continue with the other code.)
 
+Now open run_generator.py, and click the green arrow (run). You will be asked for the following so be ready with some of your earlier information when you compiled safari_gui.py (info required to give in parentheses below. You could deviate to different energy, and angle ranges if you wanted to):
+* Output base name? 
+* Energy start? (E_{min} )
+* Energy end? (E_{max})
+* Energy step? (E_{resolution})
+* Theta start? (Theta_{initial})
+* Theta end? (Theta_{final})
+* Theta step? (Angular_{resolution})
+* Phi start?
+* Phi end?
 
+Recall that Phi is the angle of the detector left and right (azimuth) which we can't change experimentally in our chamber so we keep this constant. We can rotate the sample itself which can change phi. If we use the same value for Energy, Theta, and Phi then we will not be asked what the stepping point for that term is.
 
 
 
