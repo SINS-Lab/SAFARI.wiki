@@ -6,10 +6,8 @@ _"I am David your host, and I will be giving you the basics when it comes to run
 **Running SAFARI**:
 
 Programs/compilers you will need:
-1. **Anaconda/Spyder** for Windows/MAC
-2. **code blocks** for windows
-3. python 3 and Fortran compiler (gfortran works) for Ubuntu
-
+1. **code blocks** for windows for convenient recompiling and making sure the source works
+2. python 3: https://www.python.org/downloads/
 
 code you will need to run the basics of SAFARI:
 1. **safari_gui.py**
