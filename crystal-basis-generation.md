@@ -8,3 +8,4 @@ In the misc folder inside of SAFARI there are a few programs that allow you to g
 * * This plots the crystal in 3-D. 
 
 * crystalview.py
+* * This code utilizes crystalgen.py, basisgen.py, and particles.py. Crystalview.py writes the information into crystal.input, and does a 3D diagram of the crystal lattice.
