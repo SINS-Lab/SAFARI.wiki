@@ -8,7 +8,7 @@ _"I am David your host, and I will be giving you the basics when it comes to run
 Programs/compilers you will need:
 1. **Anaconda/Spyder** for Windows/MAC
 2. **code blocks** for windows
-3. python 2/3 and Fortran compiler (gfortran works) for Ubuntu
+3. python 3 and Fortran compiler (gfortran works) for Ubuntu
 
 
 code you will need to run the basics of SAFARI:
