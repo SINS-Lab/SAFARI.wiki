@@ -103,8 +103,6 @@ If you have problems with detect_gui.py not producing your figures after you cli
 >
 > import matplotlib
 >
-> #(Qt5Agg is the backend that worked for me)
->
 > matplotlib.use('Qt5Agg')
 >
 > import matplotlib.pyplot as plt
