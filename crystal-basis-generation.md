@@ -18,8 +18,9 @@ In the misc folder inside of SAFARI there are a few programs that allow you to g
 * * axis = [# # #] is the crystal surface axes; 
 * * dir = [ 0 0 1] denotes that the z axis will be pointed upwards
 * * ex, ey, and ez are the rotated coordinate system.
+![crystshift](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/crystal_shift.png)
 
-crystal_shift.png
+
 
 * * This code also creates three files called: culled.input, crystal.input, and crystal.xyz. 
 * * This code outputs the crystal lattice in the file crystal.input
