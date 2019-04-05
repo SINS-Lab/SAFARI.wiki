@@ -1,8 +1,6 @@
 
 Welcome to the SAFARI wiki!
 
-_"I am David your host, and I will be giving you the basics when it comes to running SAFARI. I am supported by my compadre in research, chief editor Patrick Johnson, and my ever growing and knowledgeable adviser Dr. Chad Sosolik. Without further ado lets get right down to the nitty gritty"_:
-
 **Running SAFARI**:
 
 Programs/compilers you will need:
