@@ -17,13 +17,28 @@ In the misc folder inside of SAFARI there are a few programs that allow you to g
 * * np.matmul() multiplies matrices and scales them appropriately.
 * * axis = [# # #] is the crystal surface axes; 
 * * dir = [ 0 0 1] denotes that the z axis will be pointed upwards
-* * ex, ey, and ez are the rotated coordinate system.
+* * ex, ey, and ez are the rotated coordinate system in the crystal lattice system.
+* * x, y, and z are the normal surface coordinates where z is upward from the surface. 
+* * * Here we have ez and z aligned in the same direction. However, we need to know what the direction is relative to the surface and the lattice for the ex to x and ey to y directions.Looking down from the z axis we have the following figure:
 
 ![crystshift](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/crystal_shift.png)
 
+Thus what we/the code needs to do is rotate the x and y coordinate and then add the cube to the x' (=ex) and y' (=ey) crystal lattice coordinate system. 
+* * Earlier code looked at the max: if the top of the basis does not fit on the surface or down then the atom/cell should not exist.
+
+**Clearing duplicates**
+After the additional cell is created and shifted over we end up with a duplicate layer of cells that look like the following.
+
+![crystdup](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/crystal_duplicates.png)
+
+We don't want this extra layer because it is not a physical layer in our surface so we want to clear this out through the clear duplicates method. This method currently has a tolerance of 0.5 Angstroms. 
+
+( in the code d = duplicate; n = counter. )
+
+
 * * This code also creates three files called: culled.input, crystal.input, and crystal.xyz. 
 * * This code outputs the crystal lattice in the file crystal.input
-1. There is a crystal gui (Dave run code to make sure) that rotates the basis and tiles the crystal lattice accordingly. Then extends the surface to the normal surface size. There is an x,y,z offset in the crsytal lattice to the 
+1. There is a crystal gui (Dave run code to make sure) that rotates the basis and tiles the crystal lattice accordingly. Then extends the surface to the normal surface size. There is an x,y,z offset in the crystal lattice to the 
 * crystalplot.py
 * * This plots the crystal in 3-D. 
 
