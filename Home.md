@@ -9,7 +9,7 @@ Programs/compilers you will need:
     * The hyperlink should only be utilized if the version of the codeblocks installer in the SAFARI directory does not work.
 2. python 3: https://www.python.org/downloads/
 
-code you will need to run the basics of SAFARI:
+code you will need to run the basics of SAFARI (This is located in the SAFARI repository/directory):
 1. **safari_gui.py**
      - safari.input
      -filename.input associated with the run
