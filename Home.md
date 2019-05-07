@@ -5,8 +5,8 @@ Welcome to the SAFARI wiki!
 
 Programs/compilers you will need:
 1. **code blocks** for windows for convenient recompiling and making sure the source works: http://www.codeblocks.org/downloads
-    -Ensure it has the MinGw option in the installer. 
-    -The hyperlink should only be utilized if the version of the codeblocks installer in the SAFARI directory does not work.
+    * Ensure it has the MinGw option in the installer. 
+    * The hyperlink should only be utilized if the version of the codeblocks installer in the SAFARI directory does not work.
 2. python 3: https://www.python.org/downloads/
 
 code you will need to run the basics of SAFARI:
