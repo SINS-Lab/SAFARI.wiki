@@ -23,8 +23,7 @@ clear - clears up memory after having multiple plots open.
 close -closes detect_gui.py
 (you can also close detect_gui.py the old fashioned way by clicking on the x at the top right of the gui.)
 
-Next click on a file you want to look at the spectrum for. Here I will choose ![equation1](https://latex.codecogs.com/gif.latex?Na%5E&plus;) ion scattering at 100 eV at \theta = 45 degrees with respect to the surface normal of a Au (788) surface and a phi angle of 110.0 degrees
+Next click on a file you want to look at the spectrum for. Here I will choose ![equation](https://latex.codecogs.com/gif.latex?Na%5E&plus;) ion scattering at 100 eV at ![equation1](https://latex.codecogs.com/gif.latex?%5Ctheta) = 45 degrees with respect to the surface normal of a Au (788) surface and a ![equationphi](https://latex.codecogs.com/gif.latex?%5Cphi) angle of 110.0 degrees
 
-#Here I am working on creating an equation on github...
-![equation](https://latex.codecogs.com/gif.latex?%5Ctheta)
+
 
