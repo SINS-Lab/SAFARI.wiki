@@ -28,8 +28,3 @@ Next click on a file you want to look at the spectrum for. Here I will choose ![
 #Here I am working on creating an equation on github...
 ![equation](https://latex.codecogs.com/gif.latex?%5Ctheta)
 
-Method found via: 
-https://www.youtube.com/watch?v=dpVnmxpVdvg
-
-URL for getting a URL for an equation:
-https://www.codecogs.com/latex/eqneditor.php
