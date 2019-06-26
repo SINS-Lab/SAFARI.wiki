@@ -24,3 +24,5 @@ close -closes detect_gui.py
 (you can also close detect_gui.py the old fashioned way by clicking on the x at the top right of the gui.)
 
 Next click on a file you want to look at the spectrum for. Here I will choose Na^{+} ion scattering at 100 eV at \theta = 45 degrees with respect to the surface normal of a Au (788) surface and a phi angle of 110.0 degrees
+
+![equation]( \theta = 3*pi )
