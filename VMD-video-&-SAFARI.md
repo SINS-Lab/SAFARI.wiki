@@ -18,6 +18,9 @@ run all - loads all files that are select-able in the input file name drop down 
  DO NOT PRESS THIS BUTTON IF YOU HAVE TOO MANY FILES!!!
 
 
-clear
+clear - clears up memory after having multiple plots open.
 
-close
+close -closes detect_gui.py
+(you can also close detect_gui.py the old fashioned way by clicking on the x at the top right of the gui.)
+
+Next click on a file you want to look at the spectrum for. Here I will choose Na^{+} ion scattering at 100 eV at \theta = 45 degrees with respect to the surface normal of a Au (788) surface and a phi angle of 110.0 degrees
