@@ -6,7 +6,7 @@ First go to where you have your SAFARI runs, and then open up your program you a
 -> python3 detect_gui.py
 -------------------------------------
 
-![detectnow]( https://raw.githubusercontent.com/wiki/stantibuscelsior27/SAFARIwiki/images/safariimages/safaridetect.png )
+![detectnow]( https://raw.githubusercontent.com/stantibuscelsior27/SAFARIwiki/images/safariimages/safaridetect.png )
 
 
 Where:
