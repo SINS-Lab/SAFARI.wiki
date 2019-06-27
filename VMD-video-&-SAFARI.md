@@ -7,7 +7,7 @@ First go to where you have your SAFARI runs, and then open up your program you a
 -------------------------------------
 
 
-***insert picture of detect_gui.py here***
+insert picture of detect_gui.py here***
 
 Where:
 input file name - allows you to choose which file you want to get the spectrum of data (
@@ -27,11 +27,11 @@ Next click on a file you want to look at the spectrum for. Here I will choose ![
 
 Once you have clicked spectrum the following GUI will appear.
 
-***insert picture of safari_spectrum_gui.png***
+insert picture of safari_spectrum_gui.png***
 
 Here is where you can look at the Intensity vs Energy plot. This is useful for finding where you have different trajectories for a calculated k factor. Now that we have an idea of where a trajectory occured at this angle and energy initial scattering value, next let's look at the impact plot. So click on impact plot. This will provide the following GUI:
 
-***insert picture of impact plot***
+insert picture of impact plot***
 
 Where the first colorbar from the left is the relative positions of the surface atoms. The yellow indicates the topmost layer of surface atoms, and the purple indicates the lowest layer of surface atoms. In this plot we see more yellow to the left side and more purple on the right side. This indicates a stair stepped down scattering where the ions come in from the left and scatter down the step. This is indicated by the figure below.
 
