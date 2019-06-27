@@ -6,7 +6,7 @@ First go to where you have your SAFARI runs, and then open up your program you a
 -> python3 detect_gui.py
 -------------------------------------
 
-![detectnow]( https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/safaridetect.png )
+![detectnow](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/safaridetect.png)
 
 Where:
 input file name - allows you to choose which file you want to get the spectrum of data.
