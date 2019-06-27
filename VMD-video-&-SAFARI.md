@@ -90,7 +90,8 @@ Now that you have the desired colors for your atom and ion click close. Next let
 
 Doing so produces the following gui
 
-insert VMD movie maker gui***
+![movie](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/VMD_movie_generator.png)
+
 
 Next you want to set the working directory to the folder you wish to save the video inside. click:
 
