@@ -26,15 +26,15 @@ Next click on a file you want to look at the spectrum for. Here I will choose ![
 
 Once you have clicked spectrum the following GUI will appear.
 
-insert picture of safari_spectrum_gui.png***
+![spectrumsafari](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/safari_spectrum_gui.png)
 
 Here is where you can look at the Intensity vs Energy plot. This is useful for finding where you have different trajectories for a calculated k factor. Now that we have an idea of where a trajectory occured at this angle and energy initial scattering value, next let's look at the impact plot. So click on impact plot. This will provide the following GUI:
 
-insert picture of impact plot***
+![impactit](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/safari_impact_plot_gui.png)
 
 Where the first colorbar from the left is the relative positions of the surface atoms. The yellow indicates the topmost layer of surface atoms, and the purple indicates the lowest layer of surface atoms. In this plot we see more yellow to the left side and more purple on the right side. This indicates a stair stepped down scattering where the ions come in from the left and scatter down the step. This is indicated by the figure below.
 
-***insert picture of down step scattering***
+![stairing](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/impact_stair_down.png)
 
 Where the color scheme for the surface atoms is the same form as the impact plot for the surface atoms.
 
@@ -45,11 +45,11 @@ Now that we have started the VMD video, next we will get into a few of the specs
 Here I clicked on a channel double zigzag as indicated by the surface atoms in a peach color. (shift + left click)
 This displays the following video/image:
 
-insert video/image of the trajectory***
+![trajectingit](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/VMD_channel_double_zig_zag.png)
 
 Where you can change your positioning in x-y-z space by clicking and dragging your mouse around the screen. Meanwhile the controller of the video that you see is a small gui located next to the video that looks like:
 
-insert image of controller gui***
+![mainvideoswitch](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/VMD_main_controller.png)
 
 If you do not like the size of the surface atoms and scattered atom/ion then you will need to go to graphics from this controller gui. 
 
@@ -57,7 +57,8 @@ If you do not like the size of the surface atoms and scattered atom/ion then you
 
 This will display Graphics Representation gui as displayed below:
 
-insert image of graphics representation gui***
+![graphit](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/VMD_graphics_representation.png)
+
 
 Here I make the particles smaller to a sphere scale of 0.6, and I increase the sphere resolution to 14. I do the scaling so that way it is easier to see the ion interacting with the surface atoms. Meanwhile I increase the resolution in order for the surface atoms and ion/particle looks to look more like spheres. Once you have the desired sphere scale and resolution click apply.
 
