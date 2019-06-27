@@ -6,7 +6,7 @@ First go to where you have your SAFARI runs, and then open up your program you a
 -> python3 detect_gui.py
 -------------------------------------
 
- ![samurai](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safaridetect.png)
+ ![detectthis](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safari_detect.png)
 insert picture of detect_gui.py here***
 
 Where:
