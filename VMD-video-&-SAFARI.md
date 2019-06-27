@@ -10,7 +10,7 @@ First go to where you have your SAFARI runs, and then open up your program you a
 insert picture of detect_gui.py here***
 
 Where:
-input file name - allows you to choose which file you want to get the spectrum of data (
+input file name - allows you to choose which file you want to get the spectrum of data.
 
 spectrum - loads the selected input file
 
@@ -51,6 +51,46 @@ insert video/image of the trajectory***
 Where you can change your positioning in x-y-z space by clicking and dragging your mouse around the screen. Meanwhile the controller of the video that you see is a small gui located next to the video that looks like:
 
 insert image of controller gui***
+
+If you do not like the size of the surface atoms and scattered atom/ion then you will need to go to graphics from this controller gui. 
+
+           Graphics_> Representation...
+
+This will display Graphics Representation gui as displayed below:
+
+insert image of graphics representation gui***
+
+Here I make the particles smaller to a sphere scale of 0.6, and I increase the sphere resolution to 14. I do the scaling so that way it is easier to see the ion interacting with the surface atoms. Meanwhile I increase the resolution in order for the surface atoms and ion/particle looks to look more like spheres. Once you have the desired sphere scale and resolution click apply.
+
+I made the change this way because if you go to drawing method and change the method from VDW to beads sometimes not all of the atoms will be scaled correctly. 
+
+Next hit close.
+
+Now that we have a better idea of scaling the atoms and ion, next let's look at changing the color of the surface atoms and the ion.
+
+From the VMD Main, VMD controller gui, click:
+     graphics -> Colors... 
+
+This will display the following color controller gui:
+
+insert color control gui***
+
+Now if you want to change the particle's color click:
+     Name (located under categories)
+Then go to Names and click:
+     N
+Next go to colors and click on the desired color you want for the ion. Once you have clicked on your color for the ion, you want to click on the desired color for your surface atoms. In order to do this click:
+    Name -> A -> click desired color
+
+If you want to have the surface atoms that show a different color after interacting with the ion you will need to do the following:
+    Name -> X -> click desired color
+
+Now that you have the desired colors for your atom and ion click close. Next let's turn our attention to generating the video. From the Main VMD gui click:
+    Extension -> visualization -> movie maker
+
+Doing so produces the following gui
+
+insert VMD movie maker gui***
 
 
 
