@@ -43,6 +43,16 @@ Now that we have the impact plot we have a choice of how we want to display the 
 
 Now that we have started the VMD video, next we will get into a few of the specs in order to edit the video the way we want it, and save it as a video file.
 
+Here I clicked on a channel double zigzag as indicated by the surface atoms in a peach color. (shift + left click)
+This displays the following video/image:
+
+insert video/image of the trajectory***
+
+Where you can change your positioning in x-y-z space by clicking and dragging your mouse around the screen. Meanwhile the controller of the video that you see is a small gui located next to the video that looks like:
+
+insert image of controller gui***
+
+
 
 
 
