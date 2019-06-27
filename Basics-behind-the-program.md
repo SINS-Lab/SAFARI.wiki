@@ -14,11 +14,11 @@ The ion and surface atom trajectories were calculated by Hamilton’s equations 
 
 Interaction potential= Repulsive term + attractive term:
 
-[eq1](https://latex.codecogs.com/gif.latex?V_%7Brep%7D%28r%29%3D%20%5Csum_%7Bi%3D1%7D%5En%7BV_%7Bpair%7D%28r_i%29%7D)
+![repulsiveequation](https://latex.codecogs.com/gif.latex?V_%7Brep%7D%28r%29%3D%20%5Csum_%7Bi%3D1%7D%5En%7BV_%7Bpair%7D%28r_i%29%7D)
+Above is the repulsive potential term where the repulsive potential is the potentials of the surface atom pairs that interact near the ion that scatters off of the surface. Meanwhile the attractive term is given by the image charge the ion has near the surface via:
 
-![equation11](https://latex.codecogs.com/gif.latex?V_%7Brep%7D%28r%29%3D%20%5Csum_%7Bi%3D1%7D%5En%7BV_%7Bpair%7D%28r_i%29%7D)
+![attractiveequation](https://latex.codecogs.com/gif.latex?V_%7Battr%7D%28z%29%20%3D%20%5Cfrac%7B-e%5E2%7D%7B%5Csqrt%7B16%20%5Ccdot%20%28z-z_%7B0%7D%29%5E2%20&plus;%20%5Cfrac%7Be%5E4%7D%7BV_%7Bmin%7D%5E2%7D%7D%7D)
 
-𝑉_𝑎𝑡𝑡𝑟 (𝑧)=−𝑒^2/√(16⋅(𝑧−𝑧_𝑜 )^2+𝑒^4/(𝑉_𝑚𝑖𝑛^2 ))
 𝜃 measured with respect to optical surface 
 𝜙 measured with respect to the x-y coordinate system. 
 〖45〗^𝑜 in SAFARI in x-y coordinate system is akin to 〖240〗^𝑜 with 
