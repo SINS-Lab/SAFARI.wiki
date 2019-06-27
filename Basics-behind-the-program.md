@@ -1,10 +1,11 @@
 SAFARI is a classical scattering simulation code. This code minimizes the number of trajectories that must be computed in order to achieve a given energy and angular resolution in an ion-scattering simulation with a surface. There are three main modes of SAFARI:
-     -Chain mode- computes straight line positions of the ion with the surface atoms.
 
-     -Monte Carlo- computes trajectories for millions of particles that scatter for a surface and then computes how many 
+     * Chain mode- computes straight line positions of the ion with the surface atoms.
+
+     * Monte Carlo- computes trajectories for millions of particles that scatter for a surface and then computes how many 
      of these trajectories actually reach our detector.
 
-      -Adaptive grid mode -subdivides the unit cell and creates the impact of the ion with the surface.
+      * Adaptive grid mode -subdivides the unit cell and creates the impact of the ion with the surface.
       in this mode the code it optimized to compute only the trajectories that reach the detector.
                 --This is optimized for planar surfaces. Here the ion interacts with n nearest surface atoms at all times
  
