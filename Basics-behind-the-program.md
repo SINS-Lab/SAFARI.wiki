@@ -26,13 +26,7 @@ Where 45^{𝑜} in SAFARI in x-y coordinate system is akin to 240^{𝑜} with re
 
 -----------------------------------------------------------------------------------------------------------------
 Where SAFARI got its name: Most likely source is the funny language in the code that talks about going a journey around the surface in the adaptive grid mode. That is, it's literally a SAFARI.
-
-
-
-
-
-
-
+-----------------------------------------------------------------------------------------------------------------
 
 D. Goodstein et al., Journal of Vacuum Science & Technology, 6, 703 (1988).
 
