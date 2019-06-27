@@ -7,7 +7,7 @@ First go to where you have your SAFARI runs, and then open up your program you a
 -------------------------------------
 
 
-![detectnow](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safariimages/safaridetect.png)
+![detectnow]( https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARIwiki/images/safariimages/safaridetect.png )
 
 
 Where:
