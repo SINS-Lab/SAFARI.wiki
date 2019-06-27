@@ -19,12 +19,12 @@ Above is the repulsive potential term where the repulsive potential is the poten
 
 ![attractiveequation](https://latex.codecogs.com/gif.latex?V_%7Battr%7D%28z%29%20%3D%20%5Cfrac%7B-e%5E2%7D%7B%5Csqrt%7B16%20%5Ccdot%20%28z-z_%7B0%7D%29%5E2%20&plus;%20%5Cfrac%7Be%5E4%7D%7BV_%7Bmin%7D%5E2%7D%7D%7D)
 
+The angles in SAFARI:
 𝜃 measured with respect to optical surface 
 𝜙 measured with respect to the x-y coordinate system. 
-〖45〗^𝑜 in SAFARI in x-y coordinate system is akin to 〖240〗^𝑜 with 
-respect to [2 ̅11]
+Where 45^{𝑜} in SAFARI in x-y coordinate system is akin to 240^{𝑜} with respect to [2 ̅1 1]
 
-
+-----------------------------------------------------------------------------------------------------------------
 Where SAFARI got its name: Most likely source is the funny language in the code that talks about going a journey around the surface in the adaptive grid mode. That is, it's literally a SAFARI.
 
 
@@ -34,15 +34,12 @@ Where SAFARI got its name: Most likely source is the funny language in the code 
 
 
 
+D. Goodstein et al., Journal of Vacuum Science & Technology, 6, 703 (1988).
 
+D. Goodstein, S. Langer, B. Cooper. “An efficient algorithm for the simulation of hyperthermal energy ion scattering.” Journal of Vacuum Science & Technology 1988; 6: 703-707. DOI = 10.1116/1.575158.
 
+M. P. Ray et al., Physical Review B, 79, 155446-1, (2009).
 
+M. P. Ray et al., Nuclear Instruments and Methods in Physics Research B., 267, 615,  (2009).
 
-
-
-
-D. Goodstein et al., Journal of Vacuum Science & Technology, 6, 703 (1988)
-D. Goodstein, S. Langer, B. Cooper. “An efficient algorithm for the simulation of hyperthermal energy ion scattering.” Journal of Vacuum Science & Technology 1988; 6: 703-707. DOI = 10.1116/1.575158
-M. P. Ray et al., Physical Review B, 79, 155446-1, (2009)
-M. P. Ray et al., Nuclear Instruments and Methods in Physics Research B., 267, 615,  (2009)
-Sosolik, C.E., PhD thesis, Cornell University, (2001)
+Sosolik, C.E., PhD thesis, Cornell University, (2001).
