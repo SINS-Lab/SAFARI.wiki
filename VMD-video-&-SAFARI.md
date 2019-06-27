@@ -8,6 +8,8 @@ First go to where you have your SAFARI runs, and then open up your program you a
 
 ![detectthis](https://raw.githubusercontent.com/wiki/stantibuscelsior27/SAFARIwiki/images/safari_detect.png)
 
+![detectnow](https://raw.githubusercontent.com/wiki/SINS-Lab/SAFARI/images/safari_detect.png)
+
 insert picture of detect_gui.py here***
 
 Where:
