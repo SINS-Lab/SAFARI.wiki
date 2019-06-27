@@ -92,7 +92,19 @@ Doing so produces the following gui
 
 insert VMD movie maker gui***
 
+Next you want to set the working directory to the folder you wish to save the video inside. click:
 
+     Set working directory -> click on the folder you want to have your video saved -> Ok
 
+Now that we have the correct directory that we want to save the video in, next let's change the name of the video file that we wish to save. In order to do this go to the white box next to name and type in the name of the desired video file name. On the other hand rotation angle doesn't do anything when we are saving the movie file in trajectory mode (we set this part in the next few steps). Meanwhile if we change the trajectory step size this changes how fast our video will run for. If we increase trajectory step size from 1 to 5 we will be dividing the total time (here 41 seconds) by the trajectory step size (5) so we get a video total of 8 seconds. 
 
+In order to get a video of the trajectory of the ion scattering from the surface click:
+      Movie settings -> trajectory
 
+If you want a decent format that will output as a video file click:
+      format -> MPEG-1(ffmmpeg)
+
+After completing the above steps go to the VMD movie generator gui and click:
+      make movie
+
+This will compile the movie in your chosen directory. Enjoy.
